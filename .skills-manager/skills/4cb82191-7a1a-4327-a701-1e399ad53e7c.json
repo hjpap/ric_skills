@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cb82191-7a1a-4327-a701-1e399ad53e7c",
+  "path": "emil-design-eng",
+  "path_key": "emil-design-eng",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "emilkowalski/skills/emil-design-eng",
+    "subpath": "skills/emil-design-eng",
+    "branch": null
+  }
+}

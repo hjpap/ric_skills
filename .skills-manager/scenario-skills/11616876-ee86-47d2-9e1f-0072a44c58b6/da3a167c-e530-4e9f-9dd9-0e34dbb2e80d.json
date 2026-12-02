@@ -6,6 +6,7 @@
   "tools": {
     "antigravity": true,
     "claude_code": true,
+    "codebuddy": true,
     "codex": true,
     "command_code": true,
     "cursor": true,
@@ -21,6 +22,7 @@
     "openclaw": true,
     "opencode": true,
     "pi": true,
-    "qoder": true
+    "qoder": true,
+    "workbuddy": true
   }
 }
